@@ -1,0 +1,2 @@
+# AetherScript
+yeah yayayayayyaay
